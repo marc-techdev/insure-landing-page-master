@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-violet: hsl(256, 26%, 20%);
+  --color-primary-blue: hsl(216, 30%, 68%);
+  --color-neutral-dark: hsl(270, 9%, 17%);
+  --color-neutral-gray: hsl(273, 4%, 51%);
+  --color-neutral-light: hsl(0, 0%, 98%);
+
+  --font-serif: "DM Serif Display", serif;
+  --font-sans: "Karla", sans-serif;
+}
